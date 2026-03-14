@@ -1,0 +1,18 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "Taqelah Boutique" [level=1] [ref=e4]
+    - paragraph [ref=e5]: Women's Fashion
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: Username
+        - textbox "Username" [ref=e9]:
+          - /placeholder: Enter 6 letter username
+        - generic [ref=e10]:
+          - generic [ref=e11]: 0/6 characters
+          - generic [ref=e12]: Letters only
+      - generic [ref=e13]:
+        - generic [ref=e14]: Password
+        - textbox "Password" [ref=e15]:
+          - /placeholder: Enter password
+      - button "Login" [ref=e16] [cursor=pointer]
+  - text: ⚠ ✓ ⚠ ✓ ⚠ ✓ ⚠ ✓ ⚠ ✓ ⚠ ✓ ⚠ ✓ ⚠ ✓
